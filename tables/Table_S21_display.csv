@@ -1,0 +1,8 @@
+h_nm,d_nm,direction,chain,reference,K_ext_vs_ref_pct,K_5_vs_ext_pct
+25,100,Along,Table S20,Finite element,+0.0103,+0.5591
+25,100,Across,Table S20,Finite element,+0.1043,+7.1723
+50,100,Along,Table S20,Finite element,+0.0202,+0.7877
+50,100,Across,Table S20,Finite element,+0.0160,+3.6290
+50,120,Along,Table S20,Finite element,+0.0173,+0.6990
+75,100,Along,Historical Table S5,Finite element,+0.0216,+0.8151
+75,100,Across,"Historical Table S5, fine-grid mass FAIL, diagnostic only",Finite element,-0.0098,+2.5262

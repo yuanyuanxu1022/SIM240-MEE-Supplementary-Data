@@ -1,0 +1,4 @@
+method,n,signed_mean_percent,mean_absolute_percent,min_percent,max_percent,positive,negative
+OpenLB_5nm,19,3.168270,3.168270,1.263228,7.284135,19,0
+local_cubic_law,19,35.634416,35.634416,13.088228,56.417660,19,0
+fixed_V2,19,1.398830,4.003978,-12.783520,6.475477,12,7

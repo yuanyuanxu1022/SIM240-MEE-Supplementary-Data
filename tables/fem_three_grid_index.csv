@@ -1,0 +1,17 @@
+case,h_nm,d_nm,direction,qualification_status,K_5nm_m3,K_2p5nm_m3,K_1p25nm_m3,coarse_to_mid_abs_pct,mid_to_fine_abs_pct,source_archive
+h25_d25_T,25,25,across,candidate_benchmark_v3_pending_formal_qualification,2.010472175915e-24,2.005798576551e-24,2.003626091207e-24,0.232463,0.108310,docs/reports/PAPER1_fem_19x2_20261130/FEM_4_point_audit.csv
+h25_d50_T,25,50,across,candidate_benchmark_v3_pending_formal_qualification,2.070447827600e-24,2.065333120443e-24,2.062939472386e-24,0.247034,0.115896,docs/reports/PAPER1_fem_19x2_20261130/FEM_4_point_audit.csv
+h50_d25_T,50,25,across,archived_three_grid_v2,1.376786065776e-23,1.374555884152e-23,1.373503763622e-23,0.161985,0.076543,docs/reports/PAPER1_fem_v2_results_review_20261114/FIELD_READBACK.json
+h50_d50_T,50,50,across,archived_three_grid_v2,1.414969994895e-23,1.412288654308e-23,1.411023634187e-23,0.189498,0.089572,docs/reports/PAPER1_fem_v2_results_review_20261114/FIELD_READBACK.json
+h50_d75_T,50,75,across,archived_three_grid_v2,1.417302439042e-23,1.414579853429e-23,1.413294295522e-23,0.192096,0.090879,docs/reports/PAPER1_fem_v2_results_review_20261114/FIELD_READBACK.json
+h50_d100_T,50,100,across,archived_three_grid_v2,1.417343291803e-23,1.414620105881e-23,1.413334271365e-23,0.192133,0.090896,docs/reports/PAPER1_fem_v2_results_review_20261114/FIELD_READBACK.json
+h50_d120_P,50,120,along,candidate_benchmark_v3_pending_formal_qualification,6.832622403915e-23,6.835707556960e-23,6.836925656175e-23,0.045153,0.017820,docs/reports/PAPER1_fem_19x2_20261130/FEM_4_point_audit.csv
+h75_d25_T,75,25,across,archived_three_grid_v2,4.273218627446e-23,4.267992902581e-23,4.265508042987e-23,0.122290,0.058221,docs/reports/PAPER1_fem_v2_results_review_20261114/FIELD_READBACK.json
+h75_d50_T,75,50,across,archived_three_grid_v2,4.346684638623e-23,4.340294748328e-23,4.337270237176e-23,0.147006,0.069684,docs/reports/PAPER1_fem_v2_results_review_20261114/FIELD_READBACK.json
+h75_d75_T,75,75,across,archived_three_grid_v2,4.348603526444e-23,4.342155685771e-23,4.339103942126e-23,0.148274,0.070282,docs/reports/PAPER1_fem_v2_results_review_20261114/FIELD_READBACK.json
+h75_d120_T,75,120,across,archived_three_grid_v2,4.349783456087e-23,4.343344715596e-23,4.340298300277e-23,0.148024,0.070140,docs/reports/PAPER1_fem_v2_results_review_20261114/FIELD_READBACK.json
+h125_d25_T,125,25,across,archived_three_grid_v2,1.825392919402e-22,1.823987594919e-22,1.823311047658e-22,0.076988,0.037092,docs/reports/PAPER1_fem_v2_results_review_20261114/FIELD_READBACK.json
+h125_d50_T,125,50,across,archived_three_grid_v2,1.837723771547e-22,1.836062845346e-22,1.835269256977e-22,0.090380,0.043222,docs/reports/PAPER1_fem_v2_results_review_20261114/FIELD_READBACK.json
+h125_d75_T,125,75,across,archived_three_grid_v2,1.838332850853e-22,1.836683629570e-22,1.835896205454e-22,0.089713,0.042872,docs/reports/PAPER1_fem_v2_results_review_20261114/FIELD_READBACK.json
+h125_d100_T,125,100,across,archived_three_grid_v2,1.839216636787e-22,1.837573317619e-22,1.836789087422e-22,0.089349,0.042677,docs/reports/PAPER1_fem_v2_results_review_20261114/FIELD_READBACK.json
+h125_d120_P,125,120,along,candidate_benchmark_v3_pending_formal_qualification,2.781198181695e-22,2.782682181486e-22,2.783270716186e-22,0.053358,0.021150,docs/reports/PAPER1_fem_19x2_20261130/FEM_4_point_audit.csv

@@ -1,0 +1,5 @@
+response,grand_mean_percent,share_h_percent,share_d_percent,share_interaction_percent,ss_total
+local_cubic_along,94.0777,5.0221,93.4046,1.5733,60180.247353
+fixed_V2_along,2.4130,88.9836,0.6014,10.4150,791.360467
+local_cubic_across,37.5158,2.5283,93.7741,3.6976,2681.413098
+fixed_V2_across,2.5042,22.1897,42.5448,35.2655,142.654852

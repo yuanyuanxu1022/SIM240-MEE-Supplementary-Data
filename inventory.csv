@@ -1,0 +1,32 @@
+path,bytes,records,source
+tables/FEM_38_directions.csv,9633,38,FEM comparison 2026-11-30
+tables/FEM_4_point_audit.csv,1359,4,FEM comparison 2026-11-30
+tables/Table_S10_paired_width_conductance.csv,2876,4,S1 ZIP
+tables/Table_S11_common_multiplier.csv,1133,4,S1 ZIP
+tables/Table_S12_gradient_excess.csv,1247,4,S1 ZIP
+tables/Table_S13_gradient_residuals.csv,4343,16,S1 ZIP
+tables/Table_S14_fem_transverse_summary.csv,267,3,S1 ZIP
+tables/Table_S15_fem_paired_metrics.csv,5515,19,S1 ZIP
+tables/Table_S16_fem_depth_sensitivity.csv,123,3,S1 ZIP
+tables/Table_S17_doe_shares.csv,331,4,S1 ZIP
+tables/Table_S18_doe_marginals.csv,1077,32,S1 ZIP
+tables/Table_S19_doe_grid.csv,675,15,S1 ZIP
+tables/Table_S1_run_inventory.csv,20137,52,S1 ZIP
+tables/Table_S20_display.csv,207,5,Supplementary Methods (display precision)
+tables/Table_S21_display.csv,509,7,Supplementary Methods (display precision)
+tables/Table_S22_v2_main36_pointwise.csv,5458,36,S1 ZIP
+tables/Table_S2_refinement.csv,1217,8,S1 ZIP
+tables/Table_S3_periodic_checks.csv,4941,18,S1 ZIP
+tables/Table_S4_grid_archive.csv,1792,9,S1 ZIP
+tables/Table_S5_conditional_gci.csv,1958,6,S1 ZIP
+tables/Table_S6_added_gap_build_comparison.csv,1097,6,S1 ZIP
+tables/Table_S7_thin_gap_correction.csv,231,2,S1 ZIP
+tables/Table_S8_control_evidence.csv,1352,8,S1 ZIP
+tables/Table_S9_mechanism_diagnostic.csv,4777,10,S1 ZIP
+tables/archived_model_coefficients.csv,7552,32,S1 ZIP
+tables/bound_check_46_points.csv,6713,46,Rebuilt from S1 and S6
+tables/cv_predictions_and_fits.csv,81028,378,S1 ZIP
+tables/fem_three_grid_index.csv,3314,16,S1 ZIP
+tables/openlb_reproducibility_52.csv,25695,52,S1 ZIP
+tables/recomputed_outlet9.csv,2020,9,S1 ZIP
+tables/v1_v2_c4_metrics.csv,106341,609,S1 ZIP
