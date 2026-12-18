@@ -28,6 +28,6 @@ Public pre-submission data snapshot · 18 December 2026
 
 ## Verification and scope
 
-Run `sha256sum -c SHA256SUMS` from the repository root. The associated manuscript PDF has SHA-256 `3c37d03285a0cced27ba7f568c776886021fd909cf3183c0ab9677b578fc171c`.
+Run `sha256sum -c SHA256SUMS` from the repository root. The associated manuscript PDF has SHA-256 `30752c07bb1c690e9aef9d64c705e1bab6b144b7c55f8767602960252381535c`.
 
 The corresponding authors handle reasonable requests for simulation source code, solver setups and raw velocity fields. Historical OpenLB manifests lack some build metadata. This snapshot supports checks on saved values. Anonymous download and file checksums were verified on 18 December 2026. Full solver reproduction remains unverified.
