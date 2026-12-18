@@ -1,6 +1,6 @@
 h_nm,d_nm,direction,chain,reference,K_ext_vs_ref_pct,K_5_vs_ext_pct
 25,100,Along,Table S20,Finite element,+0.0103,+0.5591
-25,100,Across,Table S20,Finite element,+0.1043,+7.1723
+25,100,Across,Table S20,Finite element,+0.1044,+7.1723
 50,100,Along,Table S20,Finite element,+0.0202,+0.7877
 50,100,Across,Table S20,Finite element,+0.0160,+3.6290
 50,120,Along,Table S20,Finite element,+0.0173,+0.6990
